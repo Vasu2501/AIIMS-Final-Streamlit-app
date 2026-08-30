@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIIMS Nagpur Mental Health Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <div class="brand-icon">A</div>
+          <div>
+            <p class="eyebrow">Support Assistant</p>
+            <h1>AIIMS Nagpur</h1>
+          </div>
+        </div>
+
+        <nav class="nav-panel" aria-label="Quick actions">
+          <button class="nav-button is-active" data-prompt="Can you help me feel calmer right now?">
+            Calm me down
+          </button>
+          <button class="nav-button" data-prompt="What are some healthy ways to manage stress?">
+            Stress help
+          </button>
+          <button class="nav-button" data-prompt="Give me a quick daily wellness routine.">
+            Daily routine
+          </button>
+          <button class="nav-button" data-prompt="I need grounding techniques for anxiety.">
+            Grounding tips
+          </button>
+        </nav>
+
+        <div class="sidebar-card">
+          <p class="card-title">Need immediate support?</p>
+          <p>
+            If you feel unsafe or in immediate danger, contact local emergency services or a trusted person right away.
+          </p>
+        </div>
+      </aside>
+
+      <main class="chat-panel">
+        <header class="chat-header">
+          <div>
+            <p class="eyebrow">Mental wellness companion</p>
+            <h2>How can I support you today?</h2>
+          </div>
+          <span class="status-pill">Online</span>
+        </header>
+
+        <section class="chat-window" id="chatWindow" aria-live="polite">
+          <div class="message bot">
+            <div class="avatar">E</div>
+            <div class="bubble">
+              <p>Hello! I’m here to support you with stress, emotional balance, and healthy coping habits. What would you like to talk about today?</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="suggestion-row" aria-label="Suggested prompts">
+          <button class="suggestion" data-prompt="I’m feeling overwhelmed and need a reset.">
+            Feeling overwhelmed
+          </button>
+          <button class="suggestion" data-prompt="Help me build a better sleep routine.">
+            Better sleep
+          </button>
+          <button class="suggestion" data-prompt="I want to reduce stress at work.">
+            Work stress
+          </button>
+        </div>
+
+        <form class="composer" id="chatForm">
+          <label class="sr-only" for="userInput">Type your message</label>
+          <textarea id="userInput" rows="1" placeholder="Write your message here..."></textarea>
+          <button type="submit" class="send-button">Send</button>
+        </form>
+      </main>
+    </div>
+
+    <script src="chatbot.js"></script>
+  </body>
+</html>
